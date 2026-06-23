@@ -8,11 +8,14 @@ The current version is v.0.2.3 (23-June-2026) that is compatible with all R4.x v
 
 ### Installation
 
-You can install the package from this repository like so (you need the packages `devtools` and `githubinstall` installed):
+You can install the package from this repository like so:
 
-```         
-library(githubinstall)
-githubinstall("skeptikantin/collostructions")
+```
+# Install remotes if you don't have it
+install.packages("remotes")
+
+# Install using the full repository path
+remotes::install_github("skeptikantin/collostructions")
 ```
 
 ### Usage (quick guide)

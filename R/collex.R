@@ -6,7 +6,7 @@ collex <- function(x, corpsize = 1e+08L, am = "logl", reverse = FALSE,
 
   # if looping over list of dataframes, input data is of class list
   # which needs to be converted to class dataframe
-  if (is.list(x)) {
+  if (inherits(x, "list")) {
     x <- as.data.frame(x)
     names(x) <- names(x[[1]])
     rownames(x) <- NULL

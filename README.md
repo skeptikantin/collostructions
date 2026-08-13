@@ -18,6 +18,8 @@ install.packages("remotes")
 remotes::install_github("skeptikantin/collostructions")
 ```
 
+Note: You may need a Git installation for this to work. If you do not have one, or are unsure how to get one, considering using the binaries via the "Releases" tab on the right (see comment above).
+
 ### Usage (quick guide)
 
 The package is discussed in Episode X of my R tutorial, which you can find [here](https://www.youtube.com/playlist?list=PLIZN-827NSIONkLPWpjaFr0mlKacSLTRy). The tutorial was done quite a while ago with a much earlier version of the package that lacked many of the features it now has, but the principle is still the same.
